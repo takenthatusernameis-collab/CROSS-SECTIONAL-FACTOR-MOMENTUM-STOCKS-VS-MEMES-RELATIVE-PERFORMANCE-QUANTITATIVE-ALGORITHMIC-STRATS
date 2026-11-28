@@ -25,10 +25,10 @@ _NAV source: live mark-to-market observation. Values as of 2026-11-28 17:43:57 U
 
 ## Latest workflow result
 
-- **Paper runner status:** **MONITORING_ONLY**
+- **Paper runner status:** **REBALANCE_BLOCKED**
 - **Ranking data gate:** PASS
-- **Monitoring operation:** MONITORING
-- **Age of latest saved mark/snapshot:** 0 minutes
+- **Monitoring operation:** MONITORING_BLOCKED
+- **Age of latest saved mark/snapshot:** 315 minutes
 
 ## Lifetime strategy performance
 
@@ -111,10 +111,11 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 - **Risk-data quality:** **COMPLETE_CURRENT_CYCLE**
 - **Historical risk intervals:** 12 complete / 0 incomplete
 - **Latest completed risk interval:** COMPLETE
+- **Latest monitoring warning:** PaperError: Monitored paper NAV is non-positive
 
 ## Cooldown safeguard
 
-- **Cooldown flag:** **ACTIVE (1)**
+- **Cooldown flag:** **READY (0)**
 - Activated: 2026-11-27 18:17:06 UTC
 - Scheduled reset: 2026-11-28 18:18:00 UTC
 - Current cycle start: 2026-11-27 18:17:06 UTC
@@ -122,11 +123,11 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 ## Timestamps and provenance
 
-- **STATUS.md generated:** 2026-11-28 17:44:02 UTC
-- **Paper workflow started:** 2026-11-28 17:43:29 UTC
+- **STATUS.md generated:** 2026-11-28 22:59:09 UTC
+- **Paper workflow started:** 2026-11-28 22:58:05 UTC
 - **Latest saved market observation:** 2026-11-28 17:43:57 UTC
 - **Workflow trigger:** **schedule / paper**
-- **GitHub Actions run:** [46171992686](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/46171992686)
+- **GitHub Actions run:** [46199242808](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/46199242808)
 
 ## Interpretation notes
 
