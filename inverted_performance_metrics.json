@@ -3,12 +3,12 @@
   "costs": "recorded entry/exit fees retained; posted and pending funding cashflows sign-reversed",
   "execution_limit": "Original paper fill prices and quantities are reused for both directions. Historical opposite-side order-book VWAP was not stored, so incremental bid/ask spread impact for the inverted fills cannot be reconstructed.",
   "initial_nav_usdt": "10",
-  "latest_nav_usdt": "14.24388991753300000000000000",
-  "latest_pnl_usdt": "4.24388991753300000000000000",
-  "latest_roi_pct": "42.43889917533000000000000000",
-  "max_drawdown_pct": "-24.63413999069901079413837085",
+  "latest_nav_usdt": "14.24011531120300000000000000",
+  "latest_pnl_usdt": "4.24011531120300000000000000",
+  "latest_roi_pct": "42.40115311203000000000000000",
+  "max_drawdown_pct": "-24.65411181397930976606163917",
   "method": "opposite-side counterfactual on the same selected contracts, timestamps and original quantities",
-  "observation_count": 115,
+  "observation_count": 116,
   "open_trade_count": 2,
   "status": "OK"
 }
