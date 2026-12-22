@@ -28,7 +28,7 @@ _NAV source: live mark-to-market observation. Values as of 2026-12-22 01:50:19 U
 - **Paper runner status:** **REBALANCE_BLOCKED**
 - **Ranking data gate:** PASS
 - **Monitoring operation:** MONITORING_BLOCKED
-- **Age of latest saved mark/snapshot:** 843 minutes
+- **Age of latest saved mark/snapshot:** 1163 minutes
 
 ## Lifetime strategy performance
 
@@ -145,11 +145,11 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 ## Timestamps and provenance
 
-- **STATUS.md generated:** 2026-12-22 15:54:02 UTC
-- **Paper workflow started:** 2026-12-22 15:51:07 UTC
+- **STATUS.md generated:** 2026-12-22 21:14:02 UTC
+- **Paper workflow started:** 2026-12-22 21:12:15 UTC
 - **Latest saved market observation:** 2026-12-22 01:50:19 UTC
 - **Workflow trigger:** **schedule / paper**
-- **GitHub Actions run:** [51101143459](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/51101143459)
+- **GitHub Actions run:** [51171099450](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/51171099450)
 
 ## Interpretation notes
 
