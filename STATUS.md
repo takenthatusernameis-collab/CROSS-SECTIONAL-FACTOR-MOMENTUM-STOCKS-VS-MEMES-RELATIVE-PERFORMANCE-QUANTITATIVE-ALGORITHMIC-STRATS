@@ -8,20 +8,20 @@
 
 | Metric | Latest value |
 |---|---:|
-| Current NAV | **2.62 USDT** |
+| Current NAV | **3.57 USDT** |
 | Starting capital | 10.00 USDT |
-| NAV change vs starting capital | **-7.38 USDT** |
-| Portfolio ROI vs starting capital | **-73.79%** |
-| Current-cycle ROI | -48.97% |
-| Unrealized P&L (gross) | -2.54 USDT |
+| NAV change vs starting capital | **-6.43 USDT** |
+| Portfolio ROI vs starting capital | **-64.28%** |
+| Current-cycle ROI | -30.45% |
+| Unrealized P&L (gross) | -1.59 USDT |
 | Cumulative realized gross P&L | -3.89 USDT |
 | Fees paid to date | 0.43 USDT |
 | Funding posted to ledger | -0.52 USDT |
 | Estimated funding pending | 0.00 USDT |
-| Gross exposure | 13.80 USDT |
+| Gross exposure | 12.84 USDT |
 | Closed trades | 46 |
 
-_NAV source: live mark-to-market observation. Values as of 2026-12-28 21:05:07 UTC._
+_NAV source: live mark-to-market observation. Values as of 2026-12-29 03:40:40 UTC._
 
 ## Latest workflow result
 
@@ -33,14 +33,14 @@ _NAV source: live mark-to-market observation. Values as of 2026-12-28 21:05:07 U
 ## Lifetime strategy performance
 
 - **Initial capital:** 10.00 USDT
-- **Current equity P&L vs initial capital:** **-7.38 USDT**
-- **Lifetime portfolio ROI:** **-73.79%**
-- **Equity-curve observations:** 171
+- **Current equity P&L vs initial capital:** **-6.43 USDT**
+- **Lifetime portfolio ROI:** **-64.28%**
+- **Equity-curve observations:** 172
 - **Closed trades:** 46 | **Open trades:** 2
 - **Realized net P&L on closed trades:** -4.84 USDT
 - **Closed-trade win rate:** 45.65%
 - **Profit factor:** 0.7631740774624269258898356215
-- **Annualized Sortino ratio:** **20.60**
+- **Annualized Sortino ratio:** **21.14**
 - **Sortino status:** AVAILABLE
 - **Sortino method:** consecutive UTC daily equity closes, 0% minimum acceptable return, annualized by √365; requires at least 20 valid daily returns and 5 negative days.
 - **Sampled equity-curve MDD:** -99.08%
@@ -107,10 +107,10 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 ## Inverted-position alternative
 
 - This is a retrospective counterfactual using the same selected contracts, entry/exit times and quantities with both position directions reversed.
-- **Alternative equity:** **16.52 USDT** from 10.00 USDT
-- **Alternative lifetime ROI:** **65.16%**
+- **Alternative equity:** **15.56 USDT** from 10.00 USDT
+- **Alternative lifetime ROI:** **55.64%**
 - **Alternative sampled MDD:** -50.30%
-- **Observations:** 171 | **Closed legs:** 46 | **Open legs:** 2
+- **Observations:** 172 | **Closed legs:** 46 | **Open legs:** 2
 
 ![Inverted positions counterfactual equity curve](https://raw.githubusercontent.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/bitget-paper-portfolio-state/inverted_equity_curve.svg)
 [Inverted equity curve CSV](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/blob/bitget-paper-portfolio-state/inverted_equity_curve.csv) · [Inverted daily equity](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/blob/bitget-paper-portfolio-state/inverted_daily_equity.csv) · [Alternative metrics](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/blob/bitget-paper-portfolio-state/inverted_performance_metrics.json)
@@ -122,8 +122,8 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 | Leg | Contract | Quantity | Entry | Latest mark | Unrealized P&L | Trade ROI |
 |---|---|---:|---:|---:|---:|---:|
-| LONG | CLSKUSDT | 1.050000 | 4.87300000 | 5.35000000 | 0.50 USDT | 9.67% |
-| SHORT | SKYAIUSDT | 138.000000 | 0.03726000 | 0.05928000 | -3.04 USDT | -59.18% |
+| LONG | CLSKUSDT | 1.050000 | 4.87300000 | 5.34900000 | 0.50 USDT | 9.65% |
+| SHORT | SKYAIUSDT | 138.000000 | 0.03726000 | 0.05238000 | -2.09 USDT | -40.64% |
 
 ## Risk
 
@@ -145,11 +145,11 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 ## Timestamps and provenance
 
-- **STATUS.md generated:** 2026-12-28 21:06:15 UTC
-- **Paper workflow started:** 2026-12-28 21:04:27 UTC
-- **Latest saved market observation:** 2026-12-28 21:05:07 UTC
+- **STATUS.md generated:** 2026-12-29 03:41:48 UTC
+- **Paper workflow started:** 2026-12-29 03:39:39 UTC
+- **Latest saved market observation:** 2026-12-29 03:40:40 UTC
 - **Workflow trigger:** **schedule / paper**
-- **GitHub Actions run:** [52385236316](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/52385236316)
+- **GitHub Actions run:** [52442650920](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/52442650920)
 
 ## Interpretation notes
 
