@@ -1,20 +1,20 @@
 {
-  "closed_net_pnl_usdt": "-3.770618717266370000000000002",
-  "closed_trade_count": 48,
+  "closed_net_pnl_usdt": "-2.472010311216370000000000002",
+  "closed_trade_count": 50,
   "daily_return_count": 41,
   "downside_days": 19,
   "downside_deviation_pct": "21.51800757215526630683091165",
   "equity_curve_mdd_pct": "-99.08070832203495093373711983",
-  "mean_daily_return_pct": "27.30710245339713738680270854",
+  "mean_daily_return_pct": "27.03473558486110112389842498",
   "open_trade_count": 2,
-  "profit_factor": "0.8154823787478062168182077940",
-  "sortino": 24.244877602968053,
+  "profit_factor": "0.8855531950623790856248932789",
+  "sortino": 24.003054018718146,
   "sortino_annualization_days": 365,
   "sortino_min_daily_returns": 20,
   "sortino_min_downside_days": 5,
   "sortino_status": "AVAILABLE",
   "sortino_target_daily_pct": "0",
   "status": "OK",
-  "trade_count_total": 50,
-  "win_rate_pct": "47.91666666666666666666666667"
+  "trade_count_total": 52,
+  "win_rate_pct": "48.00"
 }
