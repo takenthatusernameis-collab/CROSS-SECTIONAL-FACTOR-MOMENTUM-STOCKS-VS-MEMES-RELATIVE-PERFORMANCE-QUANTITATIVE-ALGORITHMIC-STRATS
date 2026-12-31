@@ -9,17 +9,17 @@
 | Current NAV | **7.93 USDT** |
 | Starting capital | 10.00 USDT |
 | NAV change vs starting capital | **-2.07 USDT** |
-| Portfolio ROI vs starting capital | **-20.70%** |
-| Current-cycle ROI | 5.53% |
-| Unrealized P&L (gross) | 0.37 USDT |
+| Portfolio ROI vs starting capital | **-20.73%** |
+| Current-cycle ROI | 5.49% |
+| Unrealized P&L (gross) | 0.36 USDT |
 | Cumulative realized gross P&L | -1.46 USDT |
 | Fees paid to date | 0.46 USDT |
 | Funding posted to ledger | -0.56 USDT |
 | Estimated funding pending | 0.04 USDT |
-| Gross exposure | 14.10 USDT |
+| Gross exposure | 14.04 USDT |
 | Closed trades | 50 |
 
-_NAV source: live mark-to-market observation. Values as of 2026-12-31 01:58:28 UTC._
+_NAV source: live mark-to-market observation. Values as of 2026-12-31 09:15:29 UTC._
 
 ## Latest workflow result
 
@@ -32,8 +32,8 @@ _NAV source: live mark-to-market observation. Values as of 2026-12-31 01:58:28 U
 
 - **Initial capital:** 10.00 USDT
 - **Current equity P&L vs initial capital:** **-2.07 USDT**
-- **Lifetime portfolio ROI:** **-20.70%**
-- **Equity-curve observations:** 179
+- **Lifetime portfolio ROI:** **-20.73%**
+- **Equity-curve observations:** 180
 - **Closed trades:** 50 | **Open trades:** 2
 - **Realized net P&L on closed trades:** -2.47 USDT
 - **Closed-trade win rate:** 48.00%
@@ -109,10 +109,10 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 ## Inverted-position alternative
 
 - This is a retrospective counterfactual using the same selected contracts, entry/exit times and quantities with both position directions reversed.
-- **Alternative equity:** **11.15 USDT** from 10.00 USDT
-- **Alternative lifetime ROI:** **11.53%**
+- **Alternative equity:** **11.16 USDT** from 10.00 USDT
+- **Alternative lifetime ROI:** **11.56%**
 - **Alternative sampled MDD:** -50.30%
-- **Observations:** 179 | **Closed legs:** 50 | **Open legs:** 2
+- **Observations:** 180 | **Closed legs:** 50 | **Open legs:** 2
 
 ![Inverted positions counterfactual equity curve](inverted_equity_curve.svg)
 [Inverted equity curve CSV](inverted_equity_curve.csv) · [Inverted daily equity](inverted_daily_equity.csv) · [Alternative metrics](inverted_performance_metrics.json)
@@ -124,14 +124,14 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 | Leg | Contract | Quantity | Entry | Latest mark | Unrealized P&L | Trade ROI |
 |---|---|---:|---:|---:|---:|---:|
-| LONG | CYPHUSDT | 0.300000 | 19.37460000 | 21.29280000 | 0.58 USDT | 10.49% |
-| SHORT | FIGHTUSDT | 467.000000 | 0.01607500 | 0.01652000 | -0.21 USDT | -2.88% |
+| LONG | CYPHUSDT | 0.300000 | 19.37460000 | 21.18660000 | 0.54 USDT | 9.94% |
+| SHORT | FIGHTUSDT | 467.000000 | 0.01607500 | 0.01646000 | -0.18 USDT | -2.49% |
 
 ## Risk
 
 - **Strategy maximum drawdown:** -95.27% (observed minute history)
 - **Current holding-cycle MDD:** -28.93%
-- **Minute-data coverage:** 627/627 (100.00%)
+- **Minute-data coverage:** 1064/1064 (100.00%)
 - **Risk-data quality:** **COMPLETE_CURRENT_CYCLE**
 - **Historical risk intervals:** 24 complete / 1 incomplete
 - **Latest completed risk interval:** COMPLETE
@@ -146,11 +146,11 @@ Sortino remains unavailable until enough daily observations exist; no ratio is i
 
 ## Timestamps and provenance
 
-- **STATUS.md generated:** 2026-12-31 01:58:32 UTC
-- **Paper workflow started:** 2026-12-31 01:57:42 UTC
-- **Latest saved market observation:** 2026-12-31 01:58:28 UTC
+- **STATUS.md generated:** 2026-12-31 09:15:34 UTC
+- **Paper workflow started:** 2026-12-31 09:14:35 UTC
+- **Latest saved market observation:** 2026-12-31 09:15:29 UTC
 - **Workflow trigger:** **schedule / paper**
-- **GitHub Actions run:** [52882558719](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/52882558719)
+- **GitHub Actions run:** [52937766098](https://github.com/takenthatusernameis-collab/CROSS-SECTIONAL-FACTOR-MOMENTUM-STOCKS-VS-MEMES-RELATIVE-PERFORMANCE-QUANTITATIVE-ALGORITHMIC-STRATS/actions/runs/52937766098)
 
 ## Interpretation notes
 
